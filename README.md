@@ -1,5 +1,3 @@
-# FUTURE_DS_02
-Customer retention and churn analysis using Python: who leaves, why, and what can improve retention. Data Science & Analytics internship task at Future Interns.
 # Customer Retention and Churn Analysis
 
 Task 2 of my Data Science & Analytics internship at Future Interns. I analyzed telecom customer data to find who leaves, what is linked to churn, and what could improve retention.
